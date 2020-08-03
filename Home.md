@@ -49,10 +49,9 @@ The output can be validated using Enlighten and Transaction coverage between JAX
 
 ## What results can you expect?
 The links between JAXS RS operations(GET,POST,PUT,DELETE) to Java Method of the Service Class via the Controller's methods:
-
+![](https://user-images.githubusercontent.com/66819822/89180006-858f2c80-d5ae-11ea-8458-f132db4c96e6.PNG)
 XML file looks like this
-
-
+![](https://user-images.githubusercontent.com/66819822/89179993-80ca7880-d5ae-11ea-98ed-68a0a2c01042.PNG)
 
 ## Known issues
 None
