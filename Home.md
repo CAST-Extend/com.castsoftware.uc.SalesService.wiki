@@ -62,5 +62,6 @@ None
 ## Release Notes
 Version 1.0.0
  Initial publication
-
+Version 1.0.1
+ It will parse *services*.xml also, made change in logic to parse the JAX-RS links. Tag management also adjusted to parse this xml.
 
