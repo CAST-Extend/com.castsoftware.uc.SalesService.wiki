@@ -63,5 +63,5 @@ None
 Version 1.0.0
  Initial publication
 Version 1.0.1
- It will parse *services*.xml also, made change in logic to parse the JAX-RS/Spring MVC links. Tag management also adjusted to parse this xml where we had  <service id=""> tags instead of <sales-service> tag as given above.
+ It will parse *services*.xml also, made change in logic to parse the JAX-RS/Spring MVC links. Tag management also adjusted to parse this xml where we had  service  tag instead of sales-service tag as given above.
 
