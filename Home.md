@@ -52,7 +52,8 @@ The links between JAXS RS operations(GET,POST,PUT,DELETE) to Java Method of the 
 ![](https://user-images.githubusercontent.com/66819822/89180006-858f2c80-d5ae-11ea-8458-f132db4c96e6.PNG)
 XML file looks like this
 ![](https://user-images.githubusercontent.com/66819822/89179993-80ca7880-d5ae-11ea-98ed-68a0a2c01042.PNG)
-
+For ignoring the reference in Dashboard the below can be done :
+![](https://user-images.githubusercontent.com/66819822/90730529-e6746f80-e2e5-11ea-8ccc-76386c97079f.PNG)
 ## Known issues
 None
 
